@@ -66,7 +66,7 @@ TAGS: tuple[tuple[str, tuple[str, ...]], ...] = (
 
 def tags_of(title: str, cat: str = "") -> list[str]:
     # 小说仓：统一小说类 + 集藏子类（小说/演义/话本）
-    return ["小说", cat] if cat in ("演义", "话本") else ["小说"]
+    return ["小说", cat] if cat in ("演义", "话本", "玄幻", "末日", "求生") else ["小说"]
 
 
 def decode(raw: bytes) -> tuple[str, str]:
